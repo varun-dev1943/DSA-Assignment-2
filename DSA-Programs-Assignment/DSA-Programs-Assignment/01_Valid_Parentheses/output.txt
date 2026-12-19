@@ -1,0 +1,29 @@
+Test 1:
+Input:
+()
+Output:
+true
+
+Test 2:
+Input:
+()[]{}
+Output:
+true
+
+Test 3:
+Input:
+(]
+Output:
+false
+
+Test 4:
+Input:
+([])
+Output:
+true
+
+Test 5:
+Input:
+([)]
+Output:
+false

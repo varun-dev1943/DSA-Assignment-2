@@ -1,0 +1,17 @@
+Test 1:
+Input:
+3
+Output:
+5
+
+Test 2:
+Input:
+1
+Output:
+1
+
+Test 3:
+Input:
+19
+Output:
+1767263190
