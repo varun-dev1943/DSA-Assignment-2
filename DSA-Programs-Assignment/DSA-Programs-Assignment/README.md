@@ -30,8 +30,3 @@ Each folder contains a standalone C11 program. Open the folder in a terminal and
 
 The supplied PDF skips Question 5 and repeats Question 8. Both Question 8 problems are preserved as 8A and 8B. No question was invented. Mathematical exponents in the PDF were normalized to caret notation. Tree inputs use compact level-order tokens with a count (including null tokens); list inputs use counts followed by values. The programs assume inputs satisfy the stated constraints. The problem text and examples are transcribed from the PDF; diagrams are represented by their textual examples.
 
-## GitHub upload
-
-Extract the ZIP, open the inner DSA-Programs-Assignment folder and upload its contents to your repository. Do not upload the ZIP itself.
-
-[Verification report](TEST_RESULTS.md)
